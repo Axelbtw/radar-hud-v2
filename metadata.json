@@ -1,0 +1,6 @@
+{
+  "name": "RadarKoridor",
+  "description": "Türkiye iller arası radar ve hız koridoru takip, rota çizimi ve canlı GPS yol yardımı sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
