@@ -16,5 +16,3 @@ Karanlık tema (Dark Mode) ve neon detaylara sahip HUD (Head-Up Display) tasarı
 * **🎯 Dinamik Mesafe Hesaplama:** Haversine formülü kullanılarak kullanıcının radara olan kuş uçuşu mesafesi milimetrik olarak hesaplanır.
 * **🚨 Görsel ve Sesli Alarm:** Hedefe 1000 metreden fazla yaklaşıldığında ekran uyarısı ve sesli bildirim devreye girer.
 * **🔄 Otonom Veri Güncellemesi:** Her 30 dakikada bir veri kaynağını arka planda otomatik olarak güncelleyerek sistemi taze tutar.
-* **💸 Tamamen Ücretsiz Altyapı:** Google Maps API gibi ücretli veya limitli servisler yerine, Geocoding işlemleri için açık kaynaklı Nominatim API kullanılmıştır.
-
